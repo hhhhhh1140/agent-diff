@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #263044 transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: #263044;
+    border-radius: 9999px;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background: #364561;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "PingFang SC", "Hiragino Sans GB", sans-serif;
+    background-color: #0b0e14;
+    color: #e2e8f0;
+  }
+
+  code, pre, .font-mono {
+    font-family: "JetBrains Mono", "SF Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
+.diff-row-add {
+  background-color: rgba(16, 185, 129, 0.11);
+}
+
+.diff-row-remove {
+  background-color: rgba(244, 63, 94, 0.11);
+}
+
+.diff-word-add {
+  background-color: rgba(16, 185, 129, 0.34);
+  border-radius: 3px;
+  padding: 0 1px;
+}
+
+.diff-word-remove {
+  background-color: rgba(244, 63, 94, 0.35);
+  border-radius: 3px;
+  padding: 0 1px;
+}
